@@ -1,0 +1,13 @@
+[Unit]
+Description=Yodawg desktop notification daemon
+Documentation=https://github.com/feoh/yodawg
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/yodawg daemon --foreground
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target
